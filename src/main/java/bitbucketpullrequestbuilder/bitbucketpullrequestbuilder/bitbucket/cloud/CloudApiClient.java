@@ -20,7 +20,7 @@ public class CloudApiClient extends ApiClient {
 
     private static final Logger logger = Logger.getLogger(CloudApiClient.class.getName());
 
-    private static final String V2_API_BASE_URL = "https://bitbucket.org/api/2.0/repositories/";
+    private static final String V2_API_BASE_URL = "https://api.bitbucket.org/2.0/repositories/";
 
     public <T extends HttpClientFactory> CloudApiClient(String username, String password, String owner, String repositoryName, String key, String name, T httpFactory) {
         super(username, password, owner, repositoryName, key, name, httpFactory);
